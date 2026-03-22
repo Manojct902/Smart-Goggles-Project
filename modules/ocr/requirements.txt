@@ -1,0 +1,9 @@
+easyocr
+gtts
+pyttsx3
+Pillow
+opencv-python
+transformers
+torch
+torchvision
+numpy
